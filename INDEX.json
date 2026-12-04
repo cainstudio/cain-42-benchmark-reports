@@ -1,0 +1,17 @@
+[
+ {
+  "file": "docs/reports/RSI_RECURSIVE_ENGINE_AUDIT_2026-12-01.md",
+  "sha256": "59e307e65b52b12fd67522f86505a78567ec5dac26791618ce7fdfc3e7906572",
+  "bytes": 6998
+ },
+ {
+  "file": "docs/reports/CAIN42_FORENSIC_AUDIT_2026-11-14.md",
+  "sha256": "be15642849a51abe7c110b763274943611c643c61e0ab0fd73876f7add282146",
+  "bytes": 17728
+ },
+ {
+  "file": "docs/reports/CAIN 42 agentic cluster roadmap.md",
+  "sha256": "4454bfaf5c86fa88e2f60fb4266f2db2de5c44b4b859ed16926660df85a4f267",
+  "bytes": 23857
+ }
+]
